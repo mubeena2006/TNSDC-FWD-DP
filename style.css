@@ -1,0 +1,99 @@
+/* General Styles */
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    scroll-behavior: smooth;
+
+}
+
+header {
+
+    background: #333;
+
+    color: white;
+
+    padding: 10px 20px;
+
+}
+
+nav {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 10px;
+
+}
+
+nav a:hover {
+
+    text-decoration: underline;
+
+}
+
+#menu-toggle {
+
+    cursor: pointer;
+
+    font-size: 1.5rem;
+
+    display: none; /* Will show on mobile */
+
+}
+
+#nav-links.show {
+
+    display: block;
+
+}
+
+#nav-links {
+
+    display: flex;
+
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    #nav-links {
+
+        display: none;
+
+        flex-direction: column;
+
+        background: #333;
+
+        padding: 10px;
+
+    }
+
+    #menu-toggle {
+
+        display: block;
+
+    }
+
+    #nav-links.show {
+
+        display: flex;
+
+    }
+
+}
